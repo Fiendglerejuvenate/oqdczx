@@ -1,0 +1,163 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+
+# ============================================================
+# Quant_Data_Multilang
+# Python + Rust Monorepo
+# ============================================================
+
+# ------------------------------------------------------------
+# Python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+**/.venv/
+venv/
+**/venv/
+env/
+ENV/
+
+# Python packaging
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ------------------------------------------------------------
+# Rust
+# ------------------------------------------------------------
+**/target/
+**/debug/
+**/release/
+
+# Rust temporary files
+*.rs.bk
+
+# ------------------------------------------------------------
+# IDE / OS
+# ------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+
+# ------------------------------------------------------------
+# Environment variables and secrets
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+secrets.*
+*_secret.*
+config.local.toml
+
+# ------------------------------------------------------------
+# Local data and databases
+# ------------------------------------------------------------
+Data/
+data/*
+!data/Metadata/
+data/Metadata/*
+!data/Metadata/hs300_constituents_weekly.csv
+
+Database/
+database/
+
+*.duckdb
+*.duckdb.wal
+*.duckdb.write.lock
+*.db
+*.sqlite
+*.sqlite3
+
+# ------------------------------------------------------------
+# Generated datasets and exports
+# ------------------------------------------------------------
+Exports/
+exports/
+Qlib_Data_Info/
+qlib_data/
+
+*.parquet
+*.feather
+*.arrow
+*.bin
+
+# ------------------------------------------------------------
+# Runtime state and artifacts
+# ------------------------------------------------------------
+Logs/
+logs/
+
+pipeline_runs/
+.execution_locks/
+execution_locks/
+
+Artifact_Registry/
+artifact_registry_data/
+
+_migration/
+
+# Runtime configuration
+Config/*.json
+Config/.*locks/
+Config/.*/
+
+!Config/README.md
+
+# ------------------------------------------------------------
+# Temporary files
+# ------------------------------------------------------------
+reports/generated/
+reports/runtime/
+
+output/
+outputs/
+
+tmp/
+temp/
+
+*.tmp
+*.bak
+*.backup
+*.old
+
+# ------------------------------------------------------------
+# Browser profiles
+# ------------------------------------------------------------
+Quant_Data_Browser_Profile/
+**/Quant_Data_Browser_Profile/
+
+# ------------------------------------------------------------
+# Build outputs
+# ------------------------------------------------------------
+build/
+dist/
+
+*.spec
+*.exe
+
+# ------------------------------------------------------------
+# Debug logs
+# ------------------------------------------------------------
+*.log
+launcher_debug.log
+
+# ------------------------------------------------------------
+# Keep placeholders
+# ------------------------------------------------------------
+!.gitkeep
+/Quant_Data/--location
